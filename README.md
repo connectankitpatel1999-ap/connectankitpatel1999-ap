@@ -14,7 +14,8 @@ I build the numbers teams can trust: SQL across three engines, reconciled and fr
 |---|---|
 | [**ai-chat-cost-rca-dashboard**](https://github.com/connectankitpatel1999-ap/ai-chat-cost-rca-dashboard) · [demo](https://connectankitpatel1999-ap.github.io/ai-chat-cost-rca-dashboard/) | AI-studio chat logs → cost split, regeneration root causes, data-health checks |
 | [**artist-productivity-cost-dashboard**](https://github.com/connectankitpatel1999-ap/artist-productivity-cost-dashboard) · [demo](https://connectankitpatel1999-ap.github.io/artist-productivity-cost-dashboard/) | Output minutes, cost per minute vs target, artist leaderboard, runtime reconciliation |
-| [**scriptforge-studio**](https://github.com/connectankitpatel1999-ap/scriptforge-studio) · personal AI build | Gemini video-to-screenplay tool with a QA validator that scores AI scripts against human references on a six-part rubric · demo on request |
+| **ScriptForge Studio** · personal AI build | Gemini video-to-screenplay tool with a QA validator that scores AI scripts against human references on a six-part rubric · demo on request |
+| [**pulsemail**](https://github.com/connectankitpatel1999-ap/pulsemail) · personal build | Bulk email platform: chunked BullMQ dispatch at 100k+ scale, deliverability circuit breaker, PostgreSQL analytics |
 
 <sub>All demo data is synthetic, recreated for portfolio demonstration.</sub>
 
