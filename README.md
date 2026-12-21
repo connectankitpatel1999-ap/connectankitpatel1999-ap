@@ -14,8 +14,6 @@ I build the numbers teams can trust: SQL across three engines, reconciled and fr
 |---|---|
 | [**ai-chat-cost-rca-dashboard**](https://github.com/connectankitpatel1999-ap/ai-chat-cost-rca-dashboard) · [demo](https://connectankitpatel1999-ap.github.io/ai-chat-cost-rca-dashboard/) | AI-studio chat logs → cost split, regeneration root causes, data-health checks |
 | [**artist-productivity-cost-dashboard**](https://github.com/connectankitpatel1999-ap/artist-productivity-cost-dashboard) · [demo](https://connectankitpatel1999-ap.github.io/artist-productivity-cost-dashboard/) | Output minutes, cost per minute vs target, artist leaderboard, runtime reconciliation |
-| [**analytics-engineering-patterns**](https://github.com/connectankitpatel1999-ap/analytics-engineering-patterns) | Fuzzy ID mapping, rolling incremental refresh, freshness and reconciliation SQL |
-| [**apps-script-reporting-starter**](https://github.com/connectankitpatel1999-ap/apps-script-reporting-starter) | Secret-free Apps Script boilerplate: sheet sync, row-count guard, dry run, Slack SLA alerts |
 | [**scriptforge-studio**](https://github.com/connectankitpatel1999-ap/scriptforge-studio) · personal AI build | Gemini video-to-screenplay tool with a QA validator that scores AI scripts against human references on a six-part rubric · demo on request |
 
 <sub>All demo data is synthetic, recreated for portfolio demonstration.</sub>
